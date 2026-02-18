@@ -1,0 +1,14 @@
+- name: 000_example
+  description: null
+  model: null
+  base_experiment: null
+- name: A013_acceleration
+  description:
+    Second-order difference (acceleration) features for brain activity
+    signals
+  model: dual_path_cnn_bilstm
+  base_experiment: A011_jittering
+- name: A014_stacking
+  description: Ridge stacking of multiple base model predictions
+  model: ridge
+  base_experiment: A013_acceleration
