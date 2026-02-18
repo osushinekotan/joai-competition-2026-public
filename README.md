@@ -200,6 +200,8 @@ CutMix の確率・日数窓、Jittering の強度、CNN の kernel_size、シ�
 
 # 再現手順
 
+https://github.com/osushinekotan/joai-competition-2026-public
+
 ## 1. ベースモデルの学習（`A013_acceleration`）
 
 5つのハイパーパラメータ構成でベースモデルを順に学習する。
